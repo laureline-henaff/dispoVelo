@@ -1,10 +1,10 @@
-# dispovelo
+# dispoVelo
 
 > Les vélos dispo à Rennes, en un clic sur la carte.
 
-**dispovelo** (anciennement *veloStar*) est une application Windows (C# / WinForms) qui affiche sur une carte les stations de vélos en libre-service **LE vélo STAR** de Rennes, avec la disponibilité en temps réel de la station sélectionnée.
+**dispoVelo** (anciennement *veloStar*) est une application Windows (C# / WinForms) qui affiche sur une carte les stations de vélos en libre-service **LE vélo STAR** de Rennes, avec la disponibilité en temps réel de la station sélectionnée.
 
-![Logo dispovelo](Images/logoVeloStar.jpg)
+![Logo dispoVelo](Images/logoVeloStar.jpg)
 
 ## Fonctionnalités
 
