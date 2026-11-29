@@ -1,15 +1,18 @@
-# veloStar
+# dispoVelo
 
-Application Windows (C# / WinForms) qui affiche sur une carte les stations de vélos en libre-service **Vélostar** de Rennes, avec les informations de la station sélectionnée.
+> Les vélos dispo à Rennes, en un clic sur la carte.
 
-![Logo veloStar](Images/logoVeloStar.jpg)
+**dispoVelo** (anciennement *veloStar*) est une application Windows (C# / WinForms) qui affiche sur une carte les stations de vélos en libre-service **LE vélo STAR** de Rennes, avec la disponibilité en temps réel de la station sélectionnée.
+
+![Logo dispoVelo](Images/logoVeloStar.jpg)
 
 ## Fonctionnalités
 
 - Carte interactive (GMap.NET, fond Google Maps)
 - Marqueurs pour chaque station (identifiant + nom en infobulle)
 - Repères fixes : Mairie de Rennes, Lycée De La Salle
-- Clic sur une station : affichage de ses informations
+- Clic sur une station : marqueur rouge et affichage de ses informations (adresse, paiement par carte, vélos disponibles, socles disponibles, état)
+- Données récupérées depuis un service web (format JSON)
 - Calcul de distances entre stations / repères
 
 ## Prérequis
