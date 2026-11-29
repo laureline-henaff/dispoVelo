@@ -26,20 +26,20 @@
 
 | Dossier / fichier | Rôle |
 |---|---|
-| `LEveloSTAR/` | Projet principal (`FrmStations`, `ListeStations`) |
-| `UnitTestLEveloSTAR/` | Projet de tests unitaires (référencé dans la solution) |
+| `dispoVelo/` | Projet principal (`FrmStations`, `ListeStations`) |
+| `UnitTestDispoVelo/` | Projet de tests unitaires (référencé dans la solution) |
 | `Release-NETv4.0/` | Bibliothèques GMap.NET (Core, WindowsForms, WindowsPresentation) |
 | `Json130r1/` | Bibliothèque Json.NET 13.0 r1 |
 | `Images/` | Logos et icônes |
-| `LEveloSTAR.sln` | Solution Visual Studio |
+| `dispoVelo.sln` | Solution Visual Studio |
 
 ## Installation et lancement
 
 1. Cloner le dépôt :
    ```bash
-   git clone https://github.com/laurelinehenaff/velostar.git
+   git clone https://github.com/laureline-henaff/dispoVelo.git
    ```
-2. Ouvrir `LEveloSTAR.sln` dans Visual Studio.
+2. Ouvrir `dispoVelo.sln` dans Visual Studio.
 3. Vérifier que les références `GMap.NET.Core` et `GMap.NET.WindowsForms` pointent vers `Release-NETv4.0/`.
 4. Compiler et lancer (F5).
 
