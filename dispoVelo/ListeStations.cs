@@ -5,8 +5,8 @@
 using System;
 using System.Collections;
 
-// Cette classe permet de stocker en mémoire la liste des stations VéloStar
-namespace LEveloSTAR
+// Cette classe permet de stocker en mémoire la liste des stations LE vélo STAR
+namespace dispoVelo
 {
     public class ListeStations
     {
