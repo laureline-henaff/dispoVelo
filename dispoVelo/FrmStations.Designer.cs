@@ -76,7 +76,7 @@
             // 
             // pictureBox1
             // 
-            this.pictureBox1.Image = global::dispoVelo.Properties.Resources.logoVeloStar;
+            this.pictureBox1.Image = global::dispoVelo.Properties.Resources.logoDispoVelo;
             this.pictureBox1.Location = new System.Drawing.Point(193, 149);
             this.pictureBox1.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.pictureBox1.Name = "pictureBox1";
