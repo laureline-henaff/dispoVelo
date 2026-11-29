@@ -1,4 +1,4 @@
-﻿namespace LEveloSTAR
+﻿namespace dispoVelo
 {
     partial class FrmStations
     {
@@ -76,7 +76,7 @@
             // 
             // pictureBox1
             // 
-            this.pictureBox1.Image = global::LEveloSTAR.Properties.Resources.logoVeloStar;
+            this.pictureBox1.Image = global::dispoVelo.Properties.Resources.logoVeloStar;
             this.pictureBox1.Location = new System.Drawing.Point(193, 149);
             this.pictureBox1.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.pictureBox1.Name = "pictureBox1";
@@ -99,7 +99,7 @@
             this.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.Name = "FrmStations";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "Disponibilité des stations LE vélo STAR à Rennes";
+            this.Text = "dispoVelo - Disponibilité des stations LE vélo STAR à Rennes";
             this.Resize += new System.EventHandler(this.FrmStations_Resize);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
