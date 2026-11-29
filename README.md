@@ -37,7 +37,7 @@
 
 1. Cloner le dépôt :
    ```bash
-   git clone https://github.com/laurelinehenaff/velostar.git
+   git clone https://github.com/laureline-henaff/dispoVelo.git
    ```
 2. Ouvrir `dispoVelo.sln` dans Visual Studio.
 3. Vérifier que les références `GMap.NET.Core` et `GMap.NET.WindowsForms` pointent vers `Release-NETv4.0/`.
