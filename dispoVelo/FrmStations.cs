@@ -4,7 +4,7 @@ using GMap.NET;
 using GMap.NET.WindowsForms;
 using GMap.NET.WindowsForms.Markers;
 
-namespace LEveloSTAR
+namespace dispoVelo
 {
     public partial class FrmStations : Form
     {
