@@ -18,8 +18,8 @@
 ## Prérequis
 
 - Windows
-- Visual Studio 2013 ou plus récent
-- .NET Framework 4.0
+- MSBuild avec prise en charge de NuGet `PackageReference`
+- Références de compilation .NET Framework 4.5
 - Accès Internet (chargement des tuiles de la carte)
 
 ## Structure du dépôt
@@ -27,9 +27,8 @@
 | Dossier / fichier | Rôle |
 |---|---|
 | `dispoVelo/` | Projet principal (`FrmStations`, `ListeStations`) |
-| `UnitTestDispoVelo/` | Projet de tests unitaires (référencé dans la solution) |
-| `Release-NETv4.0/` | Bibliothèques GMap.NET (Core, WindowsForms, WindowsPresentation) |
-| `Json130r1/` | Bibliothèque Json.NET 13.0 r1 |
+| `Release-NETv4.0/` | Archive des bibliothèques GMap.NET |
+| `Json130r1/` | Archive des sources Json.NET 13.0 r1 |
 | `Images/` | Logos et icônes |
 | `dispoVelo.sln` | Solution Visual Studio |
 
@@ -39,9 +38,15 @@
    ```bash
    git clone https://github.com/laureline-henaff/dispoVelo.git
    ```
-2. Ouvrir `dispoVelo.sln` dans Visual Studio.
-3. Vérifier que les références `GMap.NET.Core` et `GMap.NET.WindowsForms` pointent vers `Release-NETv4.0/`.
-4. Compiler et lancer (F5).
+2. Restaurer les dépendances du projet principal depuis une invite MSBuild.
+   ```powershell
+   msbuild dispoVelo\dispoVelo.csproj -t:Restore
+   ```
+3. Récupérer les sources manquantes avant de compiler. Le projet référence notamment `Program.cs`, `Station.cs`, `Passerelle.cs` et `PasserelleJSON.cs`. La solution référence aussi le projet de tests `UnitTestDispoVelo`, absent du dépôt.
+
+## Mises à jour des dépendances
+
+Dependabot vérifie chaque semaine les références NuGet de `dispoVelo/dispoVelo.csproj` et propose des mises à jour par pull request. Les mises à jour de GMap.NET sont regroupées. Le passage à GMap.NET 2.0.2 ou ultérieur demande d'abord de relever la cible .NET Framework du projet, puis d'ajuster la règle dans `.github/dependabot.yml`.
 
 ## Technologies
 
