@@ -1,0 +1,14 @@
+version: 2
+updates:
+  - package-ecosystem: nuget
+    directory: /dispoVelo
+    schedule:
+      interval: weekly
+    groups:
+      gmap-net:
+        patterns:
+          - "GMap.NET.*"
+    ignore:
+      # Starting with 2.0.2, these packages require .NET Framework 4.6 or later.
+      - dependency-name: "GMap.NET.*"
+        versions: ["[2.0.2,)"]
